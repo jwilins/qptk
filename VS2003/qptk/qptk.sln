@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qpsound", "qpsound\qpsound.vcproj", "{33AD03B2-C911-41CC-92A6-123F7DF05549}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qpcrypt", "qpcrypt\qpcrypt.vcproj", "{7FEADED4-BC8C-4A9B-98EB-15C00D92061D}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qplag", "qplag\qplag.vcproj", "{D2A5F1CB-EC13-4755-A21E-1DB7051EF15D}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectDependencies) = postSolution
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{33AD03B2-C911-41CC-92A6-123F7DF05549}.Debug.ActiveCfg = Debug|Win32
+		{33AD03B2-C911-41CC-92A6-123F7DF05549}.Debug.Build.0 = Debug|Win32
+		{33AD03B2-C911-41CC-92A6-123F7DF05549}.Release.ActiveCfg = Release|Win32
+		{33AD03B2-C911-41CC-92A6-123F7DF05549}.Release.Build.0 = Release|Win32
+		{7FEADED4-BC8C-4A9B-98EB-15C00D92061D}.Debug.ActiveCfg = Debug|Win32
+		{7FEADED4-BC8C-4A9B-98EB-15C00D92061D}.Debug.Build.0 = Debug|Win32
+		{7FEADED4-BC8C-4A9B-98EB-15C00D92061D}.Release.ActiveCfg = Release|Win32
+		{7FEADED4-BC8C-4A9B-98EB-15C00D92061D}.Release.Build.0 = Release|Win32
+		{D2A5F1CB-EC13-4755-A21E-1DB7051EF15D}.Debug.ActiveCfg = Debug|Win32
+		{D2A5F1CB-EC13-4755-A21E-1DB7051EF15D}.Debug.Build.0 = Debug|Win32
+		{D2A5F1CB-EC13-4755-A21E-1DB7051EF15D}.Release.ActiveCfg = Release|Win32
+		{D2A5F1CB-EC13-4755-A21E-1DB7051EF15D}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

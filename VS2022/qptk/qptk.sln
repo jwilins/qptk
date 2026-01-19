@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qpsound", "qpsound\qpsound.vcxproj", "{CBA85A30-C06F-4AA5-B720-E60B0529F272}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qpcrypt", "qpcrypt\qpcrypt.vcxproj", "{C826F751-EB1B-49EA-871A-D07D73259A3D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "qplag", "qplag\qplag.vcxproj", "{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Debug|x64.ActiveCfg = Debug|x64
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Debug|x64.Build.0 = Debug|x64
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Debug|x86.ActiveCfg = Debug|Win32
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Debug|x86.Build.0 = Debug|Win32
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Release|x64.ActiveCfg = Release|x64
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Release|x64.Build.0 = Release|x64
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Release|x86.ActiveCfg = Release|Win32
+		{CBA85A30-C06F-4AA5-B720-E60B0529F272}.Release|x86.Build.0 = Release|Win32
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Debug|x64.ActiveCfg = Debug|x64
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Debug|x64.Build.0 = Debug|x64
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Debug|x86.ActiveCfg = Debug|Win32
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Debug|x86.Build.0 = Debug|Win32
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Release|x64.ActiveCfg = Release|x64
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Release|x64.Build.0 = Release|x64
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Release|x86.ActiveCfg = Release|Win32
+		{C826F751-EB1B-49EA-871A-D07D73259A3D}.Release|x86.Build.0 = Release|Win32
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Debug|x64.ActiveCfg = Debug|x64
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Debug|x64.Build.0 = Debug|x64
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Debug|x86.ActiveCfg = Debug|Win32
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Debug|x86.Build.0 = Debug|Win32
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Release|x64.ActiveCfg = Release|x64
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Release|x64.Build.0 = Release|x64
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Release|x86.ActiveCfg = Release|Win32
+		{A2C93CFA-9D58-42E4-8779-37AAA9DF4AC5}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A412767F-FFAB-4E95-ACD2-0C89733E9F32}
+	EndGlobalSection
+EndGlobal
